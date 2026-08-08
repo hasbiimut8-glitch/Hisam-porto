@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hisam Wahyudi - Cyber 3D Portfolio</title>
+    <!-- Google Fonts: Orbitron & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- Hubungkan ke File CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Kanvas Tempat Animasi 3D Three.js Berjalan -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navbar Futuristik (Sticky) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="https://hisam-ai-madura.lovable.app/" class="nav-logo">HISAM.DEV</a>
+            <ul class="nav-links">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="https://github.com/hasbiimut8-glitch" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="portofolio-container">
+        
+        <!-- Profil dengan Foto Asli -->
+               <!-- Profil dengan Perubahan Posisi & Foto Bulat -->
+        <header class="profile-card">
+            <!-- 1. Tulisan Hijau Pindah ke Paling Atas -->
+            <span class="badge-status">SYSTEM_ONLINE // VIBE_CODING</span>
+            
+            <!-- 2. Foto Profil Bulat -->
+            <div class="avatar-container">
+                <img src="https://i.ibb.co.com/4RQ6d3kk/5a2c34c1-2f4f-4be4-aaf2-e29b63f7396b.png" alt="Hisam Wahyudi" class="profile-img">
+            </div>
+
+            <h1>Hisam Wahyudi</h1>
+            
+            <!-- 3. Teks Mengetik (Typewriter) -->
+            <p id="typing-text"></p>
+            
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-neon">Eksplorasi Proyek</a>
+                <a href="https://github.com/hasbiimut8-glitch" target="_blank" class="btn btn-outline">GitHub Repository</a>
+            </div>
+        </header>
+        <!-- Proyek -->
+        <section id="projects">
+            <h2>// CORE_PROJECTS</h2>
+            <div class="projects-grid">
+                
+                <div class="projects-card">
+                    <div>
+                        <h3>CatatUang App</h3>
+                        <p>Aplikasi pengelola keuangan cerdas dilengkapi fitur LocalStorage dan mode gelap otomatis untuk efisiensi transaksi.</p>
+                    </div>
+                    <a href="https://hasbiimut8-glitch.github.io/Catat-uanng/" class="btn-sm">Akses Sistem →</a>
+                </div>
+
+                <div class="projects-card">
+                    <div>
+                        <h3>Echo Digital komik</h3>
+                        <p>Sebuah website cerita tentang koneksi, kesepian, dan sesuatu yang mulai sadar akan keberadaannya sendiri.</p>
+                    </div>
+                    <a href="https://echo-digital-komik.vercel.app/" class="btn-sm">Akses Sistem →</a>
+                </div>
+
+                <div class="projects-card">
+                    <div>
+                        <h3>Undangan Digital Kilat</h3>
+                        <p>Sistem undangan pernikahan interaktif berkecepatan tinggi dengan desain futuristik yang elegan.</p>
+                    </div>
+                    <a href="https://undang-kilat-invites.lovable.app/" class="btn-sm">Akses Sistem →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 HISAM WAHYUDI. ALL RIGHTS RESERVED.</p>
+        </footer>
+
+    </div>
+
+    <div class="chatbot-container">
+        <div class="chatbot-header" id="chatbot-toggle">
+            <span>🤖 Tanya Hisam AI</span>
+            <span id="toggle-icon">▲</span>
+        </div>
+        <div class="chatbot-body" id="chatbot-body">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message ai-message">Halo! Saya Hisam AI, asisten virtual pribadi Hisam Wahyudi. Ada yang ingin kamu tanyakan tentang karya atau keahliannya?</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Tanya sesuatu tentang Hisam...">
+                <button id="send-btn">Kirim</button>
+            </div>
+        </div>
+    </div>
+    <!-- Pustaka Three.js untuk Render 3D -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Hubungkan ke File JavaScript Eksternal -->
+    <script src="script.js"></script>
+        <!-- CHATBOT SECTION: HISAM AI -->
+</body>
+</html>
